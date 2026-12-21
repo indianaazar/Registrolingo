@@ -3332,3 +3332,54 @@ window.QPARTS[12]=[
 "img/signs/102_06.jpg"
 ]
 ];
+
+/* --- Opciones incorrectas más plausibles (v2) --- */
+(function(){
+var D={
+"10.1":["Está permitido si el acompañante tiene licencia","Está permitido en lugares cerrados o playas de estacionamiento","Está permitido en rutas de poco tránsito"],
+"10.2":["Está permitido sobre el separador cuando no hay peatones","Está permitido a baja velocidad y con balizas encendidas","Está prohibido solo en rutas y autopistas, no en zona urbana"],
+"10.8":["Solo para advertir sobrepasos en zona urbana","Solo en zona urbana, para avisar a los peatones","Para pedir paso en cualquier vía"],
+"10.11":["Condicionales si el infractor no tiene antecedentes","En suspenso en la primera infracción","Siempre sustituibles por el pago de una multa"],
+"10.19":["Es el ejercicio de un derecho y no tiene sanción","Solo es falta si el conductor tiene antecedentes","Solo obliga al secuestro del vehículo"],
+"10.20":["Falta leve con multa","Falta grave solo con multa, sin posibilidad de arresto","Infracción sin sanción si no hubo accidente"],
+"9.2":["1 año desde la fecha del accidente","3 años desde la fecha del accidente","5 años desde la fecha del accidente"],
+"9.3":["Recae únicamente en el menor","Recae en el dueño del vehículo, nunca en los padres","Recae en el instructor o el titular de la licencia"],
+"9.4":["Transferible a los padres si el conductor es menor","Transferible al dueño del vehículo","Transferible a la aseguradora"],
+"9.5":["Los mayores de 16 años","Los mayores de 18 años","Los mayores de 21 años"],
+"9.6":["Intentar mover el vehículo para liberar la calzada","Llamar a la aseguradora antes de detenerse","Seguir hasta el próximo puesto de control"],
+"9.7":["24 horas","48 horas","5 días"],
+"9.10":["10 metros del vehículo, en ambos sentidos","30 metros del vehículo, solo detrás","100 metros del vehículo, en ambos sentidos"],
+"9.15":["Sentarlo con la espalda apoyada","Acostarlo y levantarle la cabeza","Trasladarlo cuanto antes en un vehículo particular"],
+"9.17":["Acostada de costado, con las piernas bajas y sin abrigar","Sentada y con algo caliente para beber","Parada y en movimiento para mantener la circulación"],
+"8.6":["Mayor agresividad, pero mejores reflejos","Mejor percepción de distancias, pero menor atención","Solo somnolencia, sin afectar la capacidad de reacción"],
+"8.9":["Mejora la atención pero retarda la decisión","Reduce el campo visual pero no afecta los reflejos","Solo afecta si se consume en ayunas"],
+"8.11":["0,2 g/l","0,8 g/l","1 g/l"],
+"8.13":["Solo multa y retención de la licencia, sin secuestro del vehículo","Multa y quita de puntos únicamente","Suspensión de la licencia por 24 horas"],
+"8.17":["Atender con el altavoz, con el teléfono sostenido en la mano","Reducir la velocidad y hablar con frases cortas","Usar auriculares en un solo oído"],
+"8.18":["Solo afectan los de venta bajo receta","Solo afectan si se toman junto con alcohol","Solo afectan los tomados en ayunas"],
+"8.19":["Mejoran la concentración pero aumentan el cansancio","Reducen el tiempo de reacción pero alteran la visión nocturna","Solo afectan si se consumen durante el viaje"],
+"7.3":["Puede cruzarse para sobrepasar si no viene nadie","Puede cruzarse solo para girar a la izquierda","Solo prohíbe el estacionamiento"],
+"7.8":["Reducir la velocidad y cruzar si no hay peatones","Detenerse solo si hay vehículos en el cruce","Avanzar con precaución"],
+"7.10":["Prepararse para avanzar porque cambiará a verde","Cruzar si ya se está cerca de la línea de detención","Reducir la velocidad y continuar con precaución"],
+"7.15":["3","5","6"],
+"5.3":["Siempre, con o sin misión, mientras estén en servicio","Solo en zona urbana","Solo cuando el semáforo está en rojo"],
+"5.5":["Cuando se acerca a mayor velocidad que el otro vehículo","Cuando el otro vehículo es de mayor porte","Cuando el otro conductor lleva las luces encendidas"],
+"5.16":["10 metros antes","50 metros antes","Recién al iniciar el giro"],
+"5.25":["Por la derecha, en rutas de doble mano","Por la banquina, si hay espacio","Por el lado que tenga más espacio libre"],
+"5.40":["20 %","30 %","80 %"],
+"5.41":["30 km/h","70 km/h","90 km/h"],
+"5.51":["30 km/h","50 km/h","60 km/h"],
+"5.60":["10 años","14 años","16 años"],
+"5.61":["30 %","50 %","90 %"],
+"3.5":["1 mm","2 mm","3 mm"],
+"3.6":["Se desgasta de forma pareja y no afecta el frenado","Mejora la tracción en piso mojado, pero se desgasta más","Reduce el consumo, pero aumenta la distancia de frenado"],
+"3.14":["Funcionan de forma independiente, sin relación entre sí","El airbag es suficiente en impactos frontales y el cinturón solo en laterales","El cinturón solo es necesario si el vehículo no tiene airbag"],
+"3.24":["Usar sistemas de retención adecuados a su peso","Viajar sentados en el asiento trasero","Usar almohadilla elevadora cuando el cinturón no los cubre bien"],
+"3.31":["24 meses del patentamiento","48 meses del patentamiento","60 meses del patentamiento"],
+"3.32":["12 meses","18 meses","36 meses"],
+"4.12":["Reduce el consumo pero alarga la frenada","No influye en el consumo pero sí en el desgaste","Mejora el agarre en mojado pero acorta la vida del neumático"]
+};
+var E={"7.15":"Son 4: reglamentarias (rojo y blanco), preventivas (amarillo), informativas (verdes o azules) y transitorias (anaranjado)."};
+for(var k in D){var p=k.split('.'),r=window.QPARTS[p[0]]&&window.QPARTS[p[0]][+p[1]];if(r)r[2]=D[k];}
+for(var k in E){var p=k.split('.'),r=window.QPARTS[p[0]]&&window.QPARTS[p[0]][+p[1]];if(r)r[3]=E[k];}
+})();
