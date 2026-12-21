@@ -339,7 +339,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_05.jpg"
+"113_05.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -352,7 +352,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de información. Revisá la lámina de señales del manual (p. 117).",
 117,
 "S",
-"img/signs/117_05.jpg"
+"117_05.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -365,7 +365,7 @@ window.QPARTS[12]=[
 "Las transitorias son de color anaranjado e indican cambios ocasionales en la vía u obras.",
 101,
 "S",
-"img/signs/117_00.jpg"
+"117_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -378,7 +378,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_04.jpg"
+"116_04.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -391,7 +391,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/107_01.jpg"
+"107_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -404,7 +404,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_08.jpg"
+"116_08.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -417,7 +417,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/104_01.jpg"
+"104_01.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -430,7 +430,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/102_12.jpg"
+"102_12.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -443,7 +443,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/103_01.jpg"
+"103_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -456,7 +456,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_12.jpg"
+"107_12.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -469,7 +469,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_13.jpg"
+"103_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -482,7 +482,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_11.jpg"
+"102_11.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -495,7 +495,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/106_06.jpg"
+"106_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -508,7 +508,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_04.jpg"
+"102_04.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -521,7 +521,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/113_07.jpg"
+"113_07.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -534,7 +534,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/113_22.jpg"
+"113_22.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -547,7 +547,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/111_00.jpg"
+"111_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -560,7 +560,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_24.jpg"
+"107_24.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -573,7 +573,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_02.jpg"
+"113_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -586,7 +586,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_03.jpg"
+"102_03.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -599,7 +599,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/111_03.jpg"
+"111_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -612,7 +612,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_02.jpg"
+"103_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -625,7 +625,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de máximo peligro. Revisá la lámina de señales del manual (p. 106).",
 106,
 "S",
-"img/signs/106_05.jpg"
+"106_05.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -638,7 +638,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_23.jpg"
+"107_23.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -651,7 +651,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/113_13.jpg"
+"113_13.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -664,7 +664,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/107_10.jpg"
+"107_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -677,7 +677,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_08.jpg"
+"107_08.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -690,7 +690,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_03.jpg"
+"116_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -703,7 +703,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_16.jpg"
+"103_16.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -716,7 +716,7 @@ window.QPARTS[12]=[
 "Las transitorias son de color anaranjado e indican cambios ocasionales en la vía u obras.",
 101,
 "S",
-"img/signs/116_06.jpg"
+"116_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -729,7 +729,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_18.jpg"
+"103_18.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -742,7 +742,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/108_08.jpg"
+"108_08.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -755,7 +755,7 @@ window.QPARTS[12]=[
 "Las transitorias son de color anaranjado e indican cambios ocasionales en la vía u obras.",
 101,
 "S",
-"img/signs/117_07.jpg"
+"117_07.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -768,7 +768,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/102_03.jpg"
+"102_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -781,7 +781,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_06.jpg"
+"102_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -794,7 +794,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_07.jpg"
+"103_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -807,7 +807,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_20.jpg"
+"103_20.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -820,7 +820,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de información. Revisá la lámina de señales del manual (p. 117).",
 117,
 "S",
-"img/signs/117_01.jpg"
+"117_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -833,7 +833,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_10.jpg"
+"111_10.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -846,7 +846,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/109_02.jpg"
+"109_02.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -859,7 +859,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/103_22.jpg"
+"103_22.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -872,7 +872,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_06.jpg"
+"111_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -885,7 +885,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_10.jpg"
+"113_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -898,7 +898,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_22.jpg"
+"103_22.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -911,7 +911,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 102,
 "S",
-"img/signs/102_01.jpg"
+"102_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -924,7 +924,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_00.jpg"
+"102_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -937,7 +937,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de posibilidad de riesgo eventual. Revisá la lámina de señales del manual (p. 108).",
 108,
 "S",
-"img/signs/108_08.jpg"
+"108_08.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -950,7 +950,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_14.jpg"
+"103_14.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -963,7 +963,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_08.jpg"
+"103_08.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -976,7 +976,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/112_10.jpg"
+"112_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -989,7 +989,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_14.jpg"
+"107_14.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1002,7 +1002,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_10.jpg"
+"102_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1015,7 +1015,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_12.jpg"
+"102_12.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1028,7 +1028,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_22.jpg"
+"113_22.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -1041,7 +1041,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 103,
 "S",
-"img/signs/103_01.jpg"
+"103_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1054,7 +1054,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_07.jpg"
+"116_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1067,7 +1067,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_15.jpg"
+"112_15.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1080,7 +1080,7 @@ window.QPARTS[12]=[
 "Las transitorias son de color anaranjado e indican cambios ocasionales en la vía u obras.",
 101,
 "S",
-"img/signs/116_00.jpg"
+"116_00.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1093,7 +1093,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/111_07.jpg"
+"111_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1106,7 +1106,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_20.jpg"
+"113_20.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1119,7 +1119,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/106_03.jpg"
+"106_03.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1132,7 +1132,7 @@ window.QPARTS[12]=[
 "Las transitorias son de color anaranjado e indican cambios ocasionales en la vía u obras.",
 101,
 "S",
-"img/signs/116_03.jpg"
+"116_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1145,7 +1145,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_13.jpg"
+"102_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1158,7 +1158,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_19.jpg"
+"102_19.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1171,7 +1171,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/113_19.jpg"
+"113_19.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1184,7 +1184,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/112_04.jpg"
+"112_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1197,7 +1197,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_12.jpg"
+"103_12.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1210,7 +1210,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_12.jpg"
+"113_12.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1223,7 +1223,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/107_19.jpg"
+"107_19.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1236,7 +1236,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/107_13.jpg"
+"107_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1249,7 +1249,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_15.jpg"
+"113_15.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1262,7 +1262,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_08.jpg"
+"111_08.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1275,7 +1275,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/113_10.jpg"
+"113_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1288,7 +1288,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_09.jpg"
+"111_09.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1301,7 +1301,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_15.jpg"
+"103_15.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1314,7 +1314,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_10.jpg"
+"112_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1327,7 +1327,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_00.jpg"
+"113_00.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1340,7 +1340,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/107_22.jpg"
+"107_22.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1353,7 +1353,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_13.jpg"
+"112_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1366,7 +1366,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de posibilidad de riesgo eventual. Revisá la lámina de señales del manual (p. 108).",
 108,
 "S",
-"img/signs/108_06.jpg"
+"108_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1379,7 +1379,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_04.jpg"
+"112_04.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1392,7 +1392,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/106_00.jpg"
+"106_00.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -1405,7 +1405,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 103,
 "S",
-"img/signs/103_21.jpg"
+"103_21.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1418,7 +1418,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_19.jpg"
+"113_19.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1431,7 +1431,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_01.jpg"
+"107_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1444,7 +1444,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_11.jpg"
+"111_11.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1457,7 +1457,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_05.jpg"
+"111_05.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1470,7 +1470,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_16.jpg"
+"112_16.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1483,7 +1483,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_09.jpg"
+"107_09.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1496,7 +1496,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_01.jpg"
+"116_01.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -1509,7 +1509,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 103,
 "S",
-"img/signs/103_17.jpg"
+"103_17.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1522,7 +1522,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de posibilidad de riesgo eventual. Revisá la lámina de señales del manual (p. 108).",
 108,
 "S",
-"img/signs/108_07.jpg"
+"108_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1535,7 +1535,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de anticipo de otros dispositivos de control de tránsito. Revisá la lámina de señales del manual (p. 109).",
 109,
 "S",
-"img/signs/109_01.jpg"
+"109_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1548,7 +1548,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_07.jpg"
+"111_07.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1561,7 +1561,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/102_15.jpg"
+"102_15.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1574,7 +1574,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_07.jpg"
+"102_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1587,7 +1587,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_03.jpg"
+"103_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1600,7 +1600,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_18.jpg"
+"102_18.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1613,7 +1613,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/112_13.jpg"
+"112_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1626,7 +1626,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_00.jpg"
+"112_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1639,7 +1639,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de anticipo de otros dispositivos de control de tránsito. Revisá la lámina de señales del manual (p. 109).",
 109,
 "S",
-"img/signs/109_04.jpg"
+"109_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1652,7 +1652,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_02.jpg"
+"116_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1665,7 +1665,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de posibilidad de riesgo eventual. Revisá la lámina de señales del manual (p. 108).",
 108,
 "S",
-"img/signs/108_03.jpg"
+"108_03.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1678,7 +1678,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/112_07.jpg"
+"112_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1691,7 +1691,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_15.jpg"
+"102_15.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1704,7 +1704,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_17.jpg"
+"113_17.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1717,7 +1717,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de máximo peligro. Revisá la lámina de señales del manual (p. 106).",
 106,
 "S",
-"img/signs/106_02.jpg"
+"106_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1730,7 +1730,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_06.jpg"
+"116_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1743,7 +1743,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_02.jpg"
+"112_02.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -1756,7 +1756,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 102,
 "S",
-"img/signs/102_09.jpg"
+"102_09.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1769,7 +1769,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_06.jpg"
+"103_06.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -1782,7 +1782,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 103,
 "S",
-"img/signs/103_05.jpg"
+"103_05.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1795,7 +1795,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/107_07.jpg"
+"107_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1808,7 +1808,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_09.jpg"
+"102_09.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1821,7 +1821,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_09.jpg"
+"112_09.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1834,7 +1834,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de información. Revisá la lámina de señales del manual (p. 117).",
 117,
 "S",
-"img/signs/117_03.jpg"
+"117_03.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1847,7 +1847,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/102_00.jpg"
+"102_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1860,7 +1860,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_10.jpg"
+"107_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1873,7 +1873,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_10.jpg"
+"103_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1886,7 +1886,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_14.jpg"
+"102_14.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1899,7 +1899,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_14.jpg"
+"112_14.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -1912,7 +1912,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/108_05.jpg"
+"108_05.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1925,7 +1925,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_01.jpg"
+"102_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1938,7 +1938,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_00.jpg"
+"103_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1951,7 +1951,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de máximo peligro. Revisá la lámina de señales del manual (p. 106).",
 106,
 "S",
-"img/signs/106_00.jpg"
+"106_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1964,7 +1964,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_06.jpg"
+"112_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1977,7 +1977,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_07.jpg"
+"113_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -1990,7 +1990,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_01.jpg"
+"112_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2003,7 +2003,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_05.jpg"
+"112_05.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -2016,7 +2016,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 102,
 "S",
-"img/signs/102_17.jpg"
+"102_17.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2029,7 +2029,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de información. Revisá la lámina de señales del manual (p. 117).",
 117,
 "S",
-"img/signs/117_04.jpg"
+"117_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2042,7 +2042,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_05.jpg"
+"116_05.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2055,7 +2055,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de información. Revisá la lámina de señales del manual (p. 117).",
 117,
 "S",
-"img/signs/117_00.jpg"
+"117_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2068,7 +2068,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_04.jpg"
+"103_04.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2081,7 +2081,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/103_10.jpg"
+"103_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2094,7 +2094,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_16.jpg"
+"107_16.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2107,7 +2107,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/107_16.jpg"
+"107_16.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2120,7 +2120,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_08.jpg"
+"102_08.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2133,7 +2133,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/103_07.jpg"
+"103_07.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -2146,7 +2146,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 102,
 "S",
-"img/signs/102_05.jpg"
+"102_05.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2159,7 +2159,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de máximo peligro. Revisá la lámina de señales del manual (p. 106).",
 106,
 "S",
-"img/signs/106_06.jpg"
+"106_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2172,7 +2172,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_19.jpg"
+"103_19.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2185,7 +2185,7 @@ window.QPARTS[12]=[
 "Las transitorias son de color anaranjado e indican cambios ocasionales en la vía u obras.",
 101,
 "S",
-"img/signs/117_03.jpg"
+"117_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2198,7 +2198,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prioridad. Revisá la lámina de señales del manual (p. 104).",
 104,
 "S",
-"img/signs/104_01.jpg"
+"104_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2211,7 +2211,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_02.jpg"
+"107_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2224,7 +2224,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_05.jpg"
+"103_05.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2237,7 +2237,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_09.jpg"
+"103_09.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2250,7 +2250,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/111_10.jpg"
+"111_10.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2263,7 +2263,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de máximo peligro. Revisá la lámina de señales del manual (p. 106).",
 106,
 "S",
-"img/signs/106_03.jpg"
+"106_03.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2276,7 +2276,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/103_04.jpg"
+"103_04.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2289,7 +2289,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/112_01.jpg"
+"112_01.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -2302,7 +2302,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 104,
 "S",
-"img/signs/104_01.jpg"
+"104_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2315,7 +2315,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_19.jpg"
+"107_19.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2328,7 +2328,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_15.jpg"
+"107_15.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2341,7 +2341,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_11.jpg"
+"112_11.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2354,7 +2354,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_01.jpg"
+"103_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2367,7 +2367,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de información. Revisá la lámina de señales del manual (p. 117).",
 117,
 "S",
-"img/signs/117_08.jpg"
+"117_08.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2380,7 +2380,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_06.jpg"
+"113_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2393,7 +2393,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_03.jpg"
+"113_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2406,7 +2406,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_11.jpg"
+"103_11.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2419,7 +2419,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_05.jpg"
+"107_05.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2432,7 +2432,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_16.jpg"
+"102_16.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2445,7 +2445,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de posibilidad de riesgo eventual. Revisá la lámina de señales del manual (p. 108).",
 108,
 "S",
-"img/signs/108_05.jpg"
+"108_05.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -2458,7 +2458,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 103,
 "S",
-"img/signs/103_09.jpg"
+"103_09.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2471,7 +2471,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_17.jpg"
+"102_17.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2484,7 +2484,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de posibilidad de riesgo eventual. Revisá la lámina de señales del manual (p. 108).",
 108,
 "S",
-"img/signs/108_02.jpg"
+"108_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2497,7 +2497,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de máximo peligro. Revisá la lámina de señales del manual (p. 106).",
 106,
 "S",
-"img/signs/106_07.jpg"
+"106_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2510,7 +2510,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_01.jpg"
+"113_01.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2523,7 +2523,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/103_16.jpg"
+"103_16.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2536,7 +2536,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_16.jpg"
+"113_16.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2549,7 +2549,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de anticipo de otros dispositivos de control de tránsito. Revisá la lámina de señales del manual (p. 109).",
 109,
 "S",
-"img/signs/109_03.jpg"
+"109_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2562,7 +2562,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_03.jpg"
+"112_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2575,7 +2575,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_18.jpg"
+"107_18.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2588,7 +2588,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_24.jpg"
+"113_24.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2601,7 +2601,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_13.jpg"
+"107_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2614,7 +2614,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_13.jpg"
+"113_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2627,7 +2627,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_00.jpg"
+"107_00.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2640,7 +2640,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/102_09.jpg"
+"102_09.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2653,7 +2653,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_03.jpg"
+"111_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2666,7 +2666,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_23.jpg"
+"103_23.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2679,7 +2679,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_02.jpg"
+"102_02.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2692,7 +2692,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/113_01.jpg"
+"113_01.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2705,7 +2705,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/107_04.jpg"
+"107_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2718,7 +2718,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_08.jpg"
+"112_08.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2731,7 +2731,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_23.jpg"
+"113_23.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2744,7 +2744,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/112_16.jpg"
+"112_16.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2757,7 +2757,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_11.jpg"
+"113_11.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2770,7 +2770,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_17.jpg"
+"107_17.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2783,7 +2783,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_17.jpg"
+"103_17.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -2796,7 +2796,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/103_13.jpg"
+"103_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2809,7 +2809,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_12.jpg"
+"112_12.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2822,7 +2822,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_21.jpg"
+"113_21.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2835,7 +2835,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_14.jpg"
+"113_14.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -2848,7 +2848,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 102,
 "S",
-"img/signs/102_13.jpg"
+"102_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2861,7 +2861,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_04.jpg"
+"107_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2874,7 +2874,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_22.jpg"
+"107_22.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2887,7 +2887,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de máximo peligro. Revisá la lámina de señales del manual (p. 106).",
 106,
 "S",
-"img/signs/106_01.jpg"
+"106_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2900,7 +2900,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de prevención. Revisá la lámina de señales del manual (p. 116).",
 116,
 "S",
-"img/signs/116_00.jpg"
+"116_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2913,7 +2913,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_03.jpg"
+"107_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2926,7 +2926,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_21.jpg"
+"107_21.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2939,7 +2939,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_08.jpg"
+"113_08.jpg"
 ],
 [
 "¿Qué tipo de señal reglamentaria es esta?",
@@ -2952,7 +2952,7 @@ window.QPARTS[12]=[
 "Las reglamentarias se agrupan en prioridad, restricción, prohibición y fin de la prescripción (manual p. 102-105).",
 103,
 "S",
-"img/signs/103_13.jpg"
+"103_13.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2965,7 +2965,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_17.jpg"
+"112_17.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2978,7 +2978,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_09.jpg"
+"113_09.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -2991,7 +2991,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de máximo peligro. Revisá la lámina de señales del manual (p. 106).",
 106,
 "S",
-"img/signs/106_04.jpg"
+"106_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3004,7 +3004,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de posibilidad de riesgo eventual. Revisá la lámina de señales del manual (p. 108).",
 108,
 "S",
-"img/signs/108_04.jpg"
+"108_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3017,7 +3017,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de restricción. Revisá la lámina de señales del manual (p. 103).",
 103,
 "S",
-"img/signs/103_21.jpg"
+"103_21.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3030,7 +3030,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prohibición. Revisá la lámina de señales del manual (p. 102).",
 102,
 "S",
-"img/signs/102_05.jpg"
+"102_05.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -3043,7 +3043,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/113_04.jpg"
+"113_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3056,7 +3056,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_11.jpg"
+"107_11.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3069,7 +3069,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de información. Revisá la lámina de señales del manual (p. 117).",
 117,
 "S",
-"img/signs/117_07.jpg"
+"117_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3082,7 +3082,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prioridad. Revisá la lámina de señales del manual (p. 104).",
 104,
 "S",
-"img/signs/104_02.jpg"
+"104_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3095,7 +3095,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_02.jpg"
+"111_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3108,7 +3108,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_07.jpg"
+"107_07.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3121,7 +3121,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_01.jpg"
+"111_01.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3134,7 +3134,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de anticipo de otros dispositivos de control de tránsito. Revisá la lámina de señales del manual (p. 109).",
 109,
 "S",
-"img/signs/109_00.jpg"
+"109_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3147,7 +3147,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales transitorias de información. Revisá la lámina de señales del manual (p. 117).",
 117,
 "S",
-"img/signs/117_02.jpg"
+"117_02.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -3160,7 +3160,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/103_19.jpg"
+"103_19.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -3173,7 +3173,7 @@ window.QPARTS[12]=[
 "Las preventivas avisan de un peligro: forma cuadrada apoyada sobre un vértice (rombo), fondo amarillo, borde y símbolo negros.",
 101,
 "S",
-"img/signs/108_02.jpg"
+"108_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3186,7 +3186,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas de anticipo de otros dispositivos de control de tránsito. Revisá la lámina de señales del manual (p. 109).",
 109,
 "S",
-"img/signs/109_02.jpg"
+"109_02.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3199,7 +3199,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_06.jpg"
+"107_06.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3212,7 +3212,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_18.jpg"
+"113_18.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3225,7 +3225,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales preventivas que indican características de la vía. Revisá la lámina de señales del manual (p. 107).",
 107,
 "S",
-"img/signs/107_20.jpg"
+"107_20.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3238,7 +3238,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de turismo y servicios. Revisá la lámina de señales del manual (p. 113).",
 113,
 "S",
-"img/signs/113_04.jpg"
+"113_04.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3251,7 +3251,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de características de la vía. Revisá la lámina de señales del manual (p. 112).",
 112,
 "S",
-"img/signs/112_07.jpg"
+"112_07.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -3264,7 +3264,7 @@ window.QPARTS[12]=[
 "Las informativas dan datos de ruta, destino o servicios: las de ruta/destino son rectangulares verdes; las de servicio tienen fondo azul.",
 101,
 "S",
-"img/signs/113_16.jpg"
+"113_16.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -3277,7 +3277,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/102_18.jpg"
+"102_18.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3290,7 +3290,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prioridad. Revisá la lámina de señales del manual (p. 104).",
 104,
 "S",
-"img/signs/104_00.jpg"
+"104_00.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3303,7 +3303,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales reglamentarias de prioridad. Revisá la lámina de señales del manual (p. 104).",
 104,
 "S",
-"img/signs/104_03.jpg"
+"104_03.jpg"
 ],
 [
 "¿Qué indica esta señal?",
@@ -3316,7 +3316,7 @@ window.QPARTS[12]=[
 "Pertenece a las señales informativas de nomenclatura vial y destinos. Revisá la lámina de señales del manual (p. 111).",
 111,
 "S",
-"img/signs/111_00.jpg"
+"111_00.jpg"
 ],
 [
 "¿A qué categoría pertenece esta señal?",
@@ -3329,7 +3329,7 @@ window.QPARTS[12]=[
 "Las reglamentarias indican lo que se puede o no hacer: suelen ser circulares, de fondo blanco, borde rojo y símbolo negro (las de fondo azul con borde rojo son de permisión con restricción).",
 101,
 "S",
-"img/signs/102_06.jpg"
+"102_06.jpg"
 ]
 ];
 
